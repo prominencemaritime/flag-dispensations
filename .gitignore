@@ -26,6 +26,7 @@ ENV/
 logs/*.log
 logs/*.txt
 *.log
+logs/
 
 # Data (if sensitive)
 data/*.csv

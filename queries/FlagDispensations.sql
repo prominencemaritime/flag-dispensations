@@ -46,4 +46,4 @@ WHERE
 	AND je.archived_at IS NULL
 	AND v.active = 'true'
 	AND je.created_at >= NOW() - INTERVAL '1 day' * :lookback_days -- 1
-	AND js.label = :job_status;  -- 'for_approval'
+	AND js.progress = :job_status;  -- 'for_approval'
